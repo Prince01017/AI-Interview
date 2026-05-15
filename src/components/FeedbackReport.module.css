@@ -1,0 +1,183 @@
+.container {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 2rem 0;
+  animation: fadeIn 0.5s ease-out;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  border-bottom: 1px solid var(--glass-border);
+  padding-bottom: 1.5rem;
+}
+
+.titleArea h2 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.titleArea p {
+  color: #94a3b8;
+  font-size: 1.1rem;
+}
+
+.retryBtn {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.retryBtn:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.scoreSection {
+  display: flex;
+  gap: 3rem;
+  align-items: center;
+  background: var(--glass-bg);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--glass-border);
+  border-radius: 24px;
+  padding: 3rem;
+}
+
+.scoreCircleWrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  min-width: 200px;
+}
+
+.scoreCircle {
+  width: 150px;
+  height: 150px;
+}
+
+.circleBg {
+  fill: none;
+  stroke: rgba(255, 255, 255, 0.1);
+  stroke-width: 2.5;
+}
+
+.circleChart {
+  fill: none;
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  animation: fillAnimation 1.5s ease-out forwards;
+}
+
+@keyframes fillAnimation {
+  0% { stroke-dasharray: 0, 100; }
+}
+
+.scoreText {
+  fill: white;
+  font-size: 8px;
+  font-weight: 700;
+  text-anchor: middle;
+}
+
+.recommendationBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  border-radius: 9999px;
+  font-weight: 600;
+  font-size: 0.875rem;
+}
+
+.detailedFeedback {
+  flex: 1;
+}
+
+.detailedFeedback h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: var(--primary);
+}
+
+.detailedFeedback p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: var(--foreground);
+}
+
+.listsContainer {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.listCard {
+  background: var(--glass-bg);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--glass-border);
+  border-radius: 20px;
+  padding: 2rem;
+}
+
+.listCard h3 {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.listCard ul {
+  list-style-type: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.listCard li {
+  position: relative;
+  padding-left: 1.5rem;
+  line-height: 1.5;
+  color: #cbd5e1;
+}
+
+.listCard li::before {
+  content: '•';
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--primary);
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.loadingState, .errorState {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 60vh;
+  text-align: center;
+}
+
+.loadingState h2, .errorState h2 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.loadingState p, .errorState p {
+  color: #94a3b8;
+}
+
+/* Utilities used in component */
+.text-success { color: var(--success); }
+.text-warning { color: var(--warning); }
+.text-danger { color: var(--danger); }
+.text-primary { color: var(--primary); }
+.mb-4 { margin-bottom: 1rem; }
+.mt-4 { margin-top: 1rem; }
